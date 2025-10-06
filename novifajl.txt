@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-"tekst u novifajl" 
-=======
-"tekssttt u novifajl" 
->>>>>>> novagrana
+tekst u novifajl.txt
